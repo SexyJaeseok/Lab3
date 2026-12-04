@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Lab3 웹서버</title>
+</head>
+<body>
+<h1>Lab3 간단한 웹서버</h1>
+<p>정적 파일: <a href="/hello.txt">hello.txt</a></p>
+
+<h2>GET 방식 CGI</h2>
+<form action="/cgi-bin/form.cgi" method="get">
+  이름 <input type="text" name="name">
+  학과 <input type="text" name="dept">
+  <input type="submit" value="GET 전송">
+</form>
+
+<h2>POST 방식 CGI</h2>
+<form action="/cgi-bin/form.cgi" method="post">
+  이름 <input type="text" name="name">
+  메모 <input type="text" name="memo">
+  <input type="submit" value="POST 전송">
+</form>
+</body>
+</html>

@@ -1,0 +1,12 @@
+thread/thread_basic
+bounded_buffer/bounded_buffer
+hello_turn/hello_turn
+socket/echo_server
+socket/echo_client
+chat/chat_server
+chat/chat_client
+webserver/web_server
+webserver/cgi-bin/
+gtk/gtk_basic
+gtk/gtk_editor
+*.o
